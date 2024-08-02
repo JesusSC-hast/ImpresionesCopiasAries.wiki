@@ -2,7 +2,7 @@
 ## Pasos para Contribuir
 ### 1.Clonar el repositorio:
 ```bash
-./gradlew test
+git clone https://github.com/JesusSC-hast/ImpresionesCopiasAries.git
 
 ***
 
